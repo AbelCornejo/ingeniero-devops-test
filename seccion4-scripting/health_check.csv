@@ -1,0 +1,4 @@
+timestamp,url,status_code,response_time_ms,estado
+2026-12-03T09:41:05,https://httpbin.org/status/200,200,320.93,ARRIBA
+2026-12-03T09:41:05,https://httpbin.org/status/500,500,267.67,CAIDO
+2026-12-03T09:41:05,https://httpbin.org/delay/10,TIMEOUT,5172.5,CAIDO

@@ -1,0 +1,3 @@
+aws_region = "us-east-1"
+my_ip_cidr = 
+bucket_name = "devops-junior-test-bucket-2026"

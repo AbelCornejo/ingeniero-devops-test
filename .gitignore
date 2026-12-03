@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# SSH
+devops-test-key
+devops-key-test
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
